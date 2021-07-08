@@ -2,14 +2,14 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki!
 
 #### Table of Contents
 
-[Headers](#Headers)
-[Emphasis (Style Text Bold, Italic, strikethrough)](#Emphasis)
-[Blockquotes](#Blockquotes)
-[Lists](#Lists)
-[Ordered](#Ordered)
-[List CheckBox](#List-CheckBox)
-[Email](#Email)
-[Code - Programing languages ](#Code)
+[Headers](#Headers)<br>
+[Emphasis (Style Text Bold, Italic, strikethrough)](#Emphasis)<br>
+[Blockquotes](#Blockquotes)<br>
+[Lists](#Lists)<br>
+[Ordered](#Ordered)<br>
+[List CheckBox](#List-CheckBox)<br>
+[Email](#Email)<br>
+[Code - Programing languages ](#Code)<br>
 
 ## Headers
 
