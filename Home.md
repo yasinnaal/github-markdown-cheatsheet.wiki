@@ -4,9 +4,11 @@ Welcome my Github Markdown Cheatsheet wiki!
 
 [Headers](#Headers)
 
-[Emphasis](#Emphasis)
+[Emphasis (Style Text Bold, Italic, strikethrough)](#Emphasis)
 
-Lists
+[Blockquotes](#Blockquotes)
+
+[Lists](#Lists)
 
 Links
 
@@ -16,7 +18,7 @@ Code and Syntax Highlighting
 
 Tables
 
-Blockquotes
+
 
 Inline HTML
 
@@ -46,24 +48,53 @@ YouTube Videos
 ## Emphasis
 
 ```
-*This text will be italic*
+*Text will be italic*
 
-_This will also be italic_
+_Text will be italic_
 
-**This text will be bold**
+**Text will be bold**
 
-__This will also be bold__
+__Text  will be bold__
 
 *You **can** combine them*
+
+~~strikethrough text~~
 
 ```
-*This text will be italic*
+*Text will be italic*
 
-_This will also be italic_
+_Text will be italic_
 
-**This text will be bold**
+**Text will be bold**
 
-__This will also be bold__
+__Text will be bold__
 
 *You **can** combine them*
 
+~~strikethrough text~~
+
+## Blockquotes
+
+```
+As Grace Hopper said:
+> I’ve always been more interested
+> in the future than in the past.
+```
+As Grace Hopper said:
+> I’ve always been more interested
+> in the future than in the past.
+
+## Lists
+
+```
+* Item 1
+* Item 2
+* Item 2a
+* Item 2b
+* Item 3
+```
+* Item 1
+* Item 2
+  * Item 2a (add space manually)
+  * Item 2b (add space manually)
+* Item 3
