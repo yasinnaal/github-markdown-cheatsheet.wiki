@@ -2,7 +2,7 @@ Welcome to the Github Markdown Cheatsheet wiki!
 
 Table of Contents
 
-#some-markdown-heading
+[some markdown heading](#some-markdown-heading)
 
 
 
