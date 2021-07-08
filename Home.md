@@ -3,19 +3,12 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki!
 #### Table of Contents
 
 [Headers](#Headers)
-
 [Emphasis (Style Text Bold, Italic, strikethrough)](#Emphasis)
-
 [Blockquotes](#Blockquotes)
-
 [Lists](#Lists)
-
 [Ordered](#Ordered)
-
 [List CheckBox](#List-CheckBox)
-
 [Email](#Email)
-
 [Code - Programing languages ](#Code)
 
 ## Headers
