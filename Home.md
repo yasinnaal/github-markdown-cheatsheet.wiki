@@ -10,23 +10,15 @@ Welcome my Github Markdown Cheatsheet wiki!
 
 [Lists](#Lists)
 
-Links
+[Ordered](#Ordered)
 
-Images
+[List CheckBox](#List-CheckBox)
 
-Code and Syntax Highlighting
+[Email](#Email)
 
-Tables
+[Code](#Code)
 
 
-
-Inline HTML
-
-Horizontal Rule
-
-Line Breaks
-
-YouTube Videos
 
 ## Headers
 
@@ -98,3 +90,74 @@ As Grace Hopper said:
   * Item 2a (add space manually)
   * Item 2b (add space manually)
 * Item 3
+
+## Ordered
+
+```
+1. Item 1
+2. Item 2
+3. Item 3
+```
+
+## List-CheckBox
+
+```
+1. Item 1
+2. Item 2
+3. Item 3
+
+- [ ] Item A
+- [x] Item B
+- [x] Item C
+```
+1. Item 1
+2. Item 2
+3. Item 3
+
+- [ ] Item A
+- [x] Item B
+- [x] Item C
+
+## Email
+```
+<email@email.com>
+```
+<email@email.com>
+
+## Code
+
+You can add an programing language identifier after ``` to enable syntax highlighting in code block.
+
+````
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
+````
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
+
+
+````
+```java
+// Your First java Program
+class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!"); 
+    }
+}
+```
+````
+```java
+// Your First java Program
+class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!"); 
+    }
+}
+
+You can find out which keywords are valid in the [languages YAML file](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml).
