@@ -16,7 +16,7 @@ Welcome my Github Markdown Cheatsheet wiki!
 
 [Email](#Email)
 
-[Code](#Code)
+[Programing language Code](#Code)
 
 
 
@@ -128,6 +128,28 @@ As Grace Hopper said:
 
 You can add an programing language identifier after ``` to enable syntax highlighting in code block.
 
+ABAP
+````
+```ABAP
+REPORT Z_HELLO_WORLD.
+
+* ABAP Hello World!
+" we use * or " to write comments, both are supported.
+
+write 'Hello World'.
+```
+````
+
+```ABAP
+REPORT Z_HELLO_WORLD.
+
+* ABAP Hello World!
+" we use * or " to write comments, both are supported.
+
+write 'Hello World'.
+```
+
+rubby
 ````
 ```ruby
 require 'redcarpet'
@@ -141,7 +163,7 @@ markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 ```
 
-
+java
 ````
 ```java
 // Your First java Program
