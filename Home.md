@@ -2,9 +2,9 @@ Welcome to the Github Markdown Cheatsheet wiki!
 
 Table of Contents
 
-[Markdown - Link](#Link)
+#some-markdown-heading
 
-[create an anchor](#anchors-in-markdown)
+
 
 
 #Real Cool Heading
@@ -63,7 +63,9 @@ Line Breaks
 YouTube Videos
 
 
-#anchors-in-markdown
+[create an anchor](#anchors-in-markdown)
+
+
 
 
 sssssssssss
