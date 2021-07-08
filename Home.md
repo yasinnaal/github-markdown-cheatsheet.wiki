@@ -16,9 +16,7 @@ Welcome my Github Markdown Cheatsheet wiki!
 
 [Email](#Email)
 
-[Programing language Code](#Code)
-
-
+[Code - Programing languages ](#Code)
 
 ## Headers
 
