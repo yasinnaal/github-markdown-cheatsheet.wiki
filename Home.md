@@ -1,4 +1,4 @@
-Welcome my Github Markdown Cheatsheet wiki!
+Welcome to the Github Markdown Cheatsheet (syntax) wiki!
 
 #### Table of Contents
 
