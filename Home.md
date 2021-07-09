@@ -177,9 +177,9 @@ class HelloWorld {
 
 You can find out which programing language keywords are valid in the [languages YAML file](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml).
 
-##Links
+## Links
 ```
 [click here to go to Google](wwww.google.com)
 ```
 
-[click here to go to Google](wwww.google.com)
+[click here to go to Google](https://www.google.com/)
