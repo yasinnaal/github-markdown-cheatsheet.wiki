@@ -117,7 +117,7 @@ As Grace Hopper said:
 
 ## Code
 
-You can add an programing language identifier after ``` to enable syntax highlighting in code block.
+You can add language identifier after ``` to enable syntax highlighting in code block.
 
 ABAP
 ````
