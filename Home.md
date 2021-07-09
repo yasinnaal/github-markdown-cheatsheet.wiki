@@ -11,7 +11,8 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki
 [Email](#Email)<br>
 [Code - Programing languages](#Code)<br>
 [Links](#Links)<br>
-[Line Breaks](#Line Breaks)<br>
+[Line Breaks](#Line-Breaks)<br>
+[Horizontal Line](#Horizontal Line)<br>
 
 ## Headers
 
@@ -193,3 +194,35 @@ line 3<br>
 line 1<br>
 line 2<br>
 line 3<br>
+
+## Horizontal Line
+```
+Three or more...
+
+---
+
+Hyphens
+
+***
+
+Asterisks
+
+___
+
+Underscores
+
+```
+
+Three or more...
+
+---
+
+Hyphens
+
+***
+
+Asterisks
+
+___
+
+Underscores
