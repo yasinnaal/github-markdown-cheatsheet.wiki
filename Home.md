@@ -11,6 +11,7 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki
 [Email](#Email)<br>
 [Code - Programing languages](#Code)<br>
 [Links](#Links)<br>
+[Line Breaks](#Line Breaks)<br>
 
 ## Headers
 
@@ -181,5 +182,14 @@ You can find out which programing language keywords are valid in the [languages 
 ```
 [click here to go to Google](wwww.google.com)
 ```
-
 [click here to go to Google](https://www.google.com/)
+
+## Line Breaks
+```
+line 1<br>
+line 2<br>
+line 3<br>
+```
+line 1<br>
+line 2<br>
+line 3<br>
