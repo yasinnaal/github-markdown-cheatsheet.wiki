@@ -197,32 +197,21 @@ line 3<br>
 
 ## Horizontal Line
 ```
-Three or more...
-
+Hyphens (Dash)
 ---
 
-Hyphens
-
+Asterisks
 ***
 
-Asterisks
-
-___
-
 Underscores
+___
 
 ```
-
-Three or more...
-
+Hyphens (Dash)
 ---
 
-Hyphens
-
+Asterisks
 ***
 
-Asterisks
-
-___
-
 Underscores
+___
