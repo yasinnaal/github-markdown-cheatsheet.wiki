@@ -248,10 +248,10 @@ or without tip text
 
 ## Emoji
 Emoji;
-People - (😊 ; 😯 ; 💩);
-Nature - (☀️ ; ⛄ ; 🐶);
-Objects - (📁 ; 💻 ; 🔔);
-Places - (🌈 ; ⚠️ ; 🗽);
-Symbols - (♋ ; ❌ ; :shipit:);
-Kaomoji;
-Special-Symbols;
+People - (😊 , 😯 , ❤️)<br>
+Nature - (☀️ , ⛄ , 🐶)<br>
+Objects - (📁 , 💻 , 🔔)<br>
+Places - (🌈 , ⚠️ , 🗽)<br>
+Symbols - (♋ , ❌ , :shipit:)<br>
+Kaomoji;<br>
+Special-Symbols<br>
