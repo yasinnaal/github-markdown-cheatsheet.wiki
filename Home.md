@@ -258,7 +258,7 @@ or without tip text
 [Special-Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#special-symbols)<br><br>
 
 ## Shields Badges
-(https://github.com/yasinnaal/images/blob/main/badge-version.svg)
-(https://camo.githubusercontent.com/83bd89526a2a939060e8a3ccbbd1a3405205db3081ad0b663ecad698aff8ea8a/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f666f726b732f6665666f6e672f6d61726b646f776e5f726561646d65)
+See more: [https://shields.io/](https://shields.io/)
 
-![image]{https://camo.githubusercontent.com/83bd89526a2a939060e8a3ccbbd1a3405205db3081ad0b663ecad698aff8ea8a/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f666f726b732f6665666f6e672f6d61726b646f776e5f726561646d65}
+[![GitHub forks](https://img.shields.io/github/forks/fefong/markdown_readme)](https://github.com/fefong/markdown_readme/network)
+![Markdown](https://img.shields.io/badge/markdown-project-red)
