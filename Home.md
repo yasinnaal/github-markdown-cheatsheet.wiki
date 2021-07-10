@@ -253,12 +253,12 @@ to add tip text on mouse hover
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
 
 ## Emoji
-[Emoji](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji)<br><br>
-[People](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#people) - (😊 , 😯 , ❤️)<br><br>
-[Nature](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#nature) - (☀️ , ⛄ , 🐶)<br><br>
-[Objects](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#objects) - (📁 , 💻 , 🔔)<br><br>
-[Places](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#places) - (:house: , ⚠️ , 🗽)<br><br>
-[Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#symbols) - (:parking: , ❌ , :wheelchair:)<br><br>
+[Emoji](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji)<br>
+[People](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#people) - (😊 , 😯 , ❤️)<br>
+[Nature](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#nature) - (☀️ , ⛄ , 🐶)<br>
+[Objects](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#objects) - (📁 , 💻 , 🔔)<br>
+[Places](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#places) - (:house: , ⚠️ , 🗽)<br>
+[Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#symbols) - (:parking: , ❌ , :wheelchair:)<br>
 [Kaomoji](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#kaomoji)<br><br>
 [Special-Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#special-symbols)<br><br>
 
