@@ -49,7 +49,7 @@ __Text  will be bold__
 
 *You **can** combine them*
 
-~~strikethrough text~~
+~~strikethrough text (deleted text)~~ or <del>strikethrough text (deleted text)</del>
 
 ```
 *Text will be italic*
@@ -62,7 +62,7 @@ __Text will be bold__
 
 *You **can** combine them*
 
-~~strikethrough text~~
+~~strikethrough text (deleted text)~~ or <del>strikethrough text (deleted text)</del>
 
 ## Blockquotes
 
