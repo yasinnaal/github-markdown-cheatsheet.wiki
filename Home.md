@@ -247,11 +247,11 @@ or without tip text
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
 
 ## Emoji
-Emoji;
-People - (😊 , 😯 , ❤️)<br>
-Nature - (☀️ , ⛄ , 🐶)<br>
-Objects - (📁 , 💻 , 🔔)<br>
-Places - (🌈 , ⚠️ , 🗽)<br>
-Symbols - (♋ , ❌ , :shipit:)<br>
-Kaomoji;<br>
-Special-Symbols<br>
+###Emoji<br>
+###People - (😊 , 😯 , ❤️)<br>
+###Nature - (☀️ , ⛄ , 🐶)<br>
+###Objects - (📁 , 💻 , 🔔)<br>
+###Places - (🌈 , ⚠️ , 🗽)<br>
+###Symbols - (♋ , ❌ , :shipit:)<br>
+###Kaomoji;<br>
+###Special-Symbols<br>
