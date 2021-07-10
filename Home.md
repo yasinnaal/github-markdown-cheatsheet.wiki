@@ -261,5 +261,6 @@ or without tip text
 See more: [https://shields.io/](https://shields.io/)
 
 [![GitHub forks](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki)](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki)
+[![GitHub forks](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki)](https://github.com/fefong/markdown_readme/network)
 ![Markdown](https://img.shields.io/badge/markdown-project-red)
 
