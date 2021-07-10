@@ -1,1 +1,250 @@
-Welcome to the Github-Markdown-Cheatsheet wiki!
+Welcome to the Github Markdown Cheatsheet (syntax) wiki
+
+#### Table of Contents
+
+[Headers](#Headers)<br>
+[Emphasis (Style Text Bold, Italic, strikethrough)](#Emphasis)<br>
+[Blockquotes](#Blockquotes)<br>
+[Lists](#Lists)<br>
+[Ordered](#Ordered)<br>
+[List CheckBox](#List-CheckBox)<br>
+[Email](#Email)<br>
+[Code - Programing languages](#Code)<br>
+[Links](#Links)<br>
+[Line Breaks](#Line-Breaks)<br>
+[Horizontal Line](#Horizontal-Line)<br>
+[Tables](#Tables)<br>
+[Images](#Images)<br>
+[Emoji](#Emoji)<br>
+
+
+## Headers
+
+```
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
+```
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
+
+## Emphasis
+
+```
+*Text will be italic*
+
+_Text will be italic_
+
+**Text will be bold**
+
+__Text  will be bold__
+
+*You **can** combine them*
+
+~~strikethrough text~~
+
+```
+*Text will be italic*
+
+_Text will be italic_
+
+**Text will be bold**
+
+__Text will be bold__
+
+*You **can** combine them*
+
+~~strikethrough text~~
+
+## Blockquotes
+
+```
+As Grace Hopper said:
+> I’ve always been more interested
+> in the future than in the past.
+```
+As Grace Hopper said:
+> I’ve always been more interested
+> in the future than in the past.
+
+## Lists
+
+```
+* Item 1
+* Item 2
+* Item 2a
+* Item 2b
+* Item 3
+```
+* Item 1
+* Item 2
+  * Item 2a (add space manually)
+  * Item 2b (add space manually)
+* Item 3
+
+## Ordered
+
+```
+1. Item 1
+2. Item 2
+3. Item 3
+```
+
+## List-CheckBox
+
+```
+1. Item 1
+2. Item 2
+3. Item 3
+
+- [ ] Item A
+- [x] Item B
+- [x] Item C
+```
+1. Item 1
+2. Item 2
+3. Item 3
+
+- [ ] Item A
+- [x] Item B
+- [x] Item C
+
+## Email
+```
+<email@email.com>
+```
+<email@email.com>
+
+## Code
+
+You can add language identifier after ``` to enable syntax highlighting in code block.
+
+ABAP
+````
+```ABAP
+REPORT Z_HELLO_WORLD.
+
+* ABAP Hello World!
+" we use * or " to write comments, both are supported.
+
+write 'Hello World'.
+```
+````
+
+```ABAP
+REPORT Z_HELLO_WORLD.
+
+* ABAP Hello World!
+" we use * or " to write comments, both are supported.
+
+write 'Hello World'.
+```
+
+rubby
+````
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
+````
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
+
+java
+````
+```java
+// Your First java Program
+class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!"); 
+    }
+}
+```
+````
+
+```java
+// Your First java Program
+class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!"); 
+    }
+}
+```
+
+You can find out which programing language keywords are valid in the [languages YAML file](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml).
+
+## Links
+```
+[click here to go to Google](wwww.google.com)
+```
+[click here to go to Google](https://www.google.com/)
+
+## Line Breaks
+```
+line 1<br>
+line 2<br>
+line 3<br>
+```
+line 1<br>
+line 2<br>
+line 3<br>
+
+## Horizontal Line
+```
+Hyphens (Dash)
+---
+
+Asterisks
+***
+
+Underscores
+___
+
+```
+Hyphens (Dash)
+---
+
+Asterisks
+***
+
+Underscores
+___
+
+## Tables
+```
+|Column 1|Column 2|Column 3|
+|---|:---|---:|
+|Row 1 Column 1| Row 1 Column 2| Row 1 Column 3|
+|Row 2 Column 1| Row 2 Column 2| Row 2 Column 3|
+
+Note: Colons : are used to align columns lef, right, center.
+```
+|Column 1|Column 2|Column 3|
+|---|:---|---:|
+|Row 1 Column 1| Row 1 Column 2| Row 1 Column 3|
+|Row 2 Column 1| Row 2 Column 2| Row 2 Column 3|
+
+## Images
+```
+![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
+
+or without tip text
+
+!(https://github.com/yasinnaal/images/blob/main/github_logo.png")
+
+```
+![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
+
+## Emoji
+
