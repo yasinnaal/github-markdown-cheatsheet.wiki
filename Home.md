@@ -238,11 +238,15 @@ Note: Colons : are used to align columns lef, right, center.
 
 ## Images
 ```
+!(https://github.com/yasinnaal/images/blob/main/github_logo.png")
+
+to add tip text on mouse hover
+
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
 
-or without tip text
 
-!(https://github.com/yasinnaal/images/blob/main/github_logo.png")
+
+
 
 ```
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
@@ -264,4 +268,4 @@ See more: [https://shields.io/](https://shields.io/)
 [![GitHub forks](https://img.shields.io/github/forks/fefong/markdown_readme)](https://github.com/fefong/markdown_readme/network)
 ![Markdown](https://img.shields.io/badge/markdown-project-red)
 
-![Markdown](https://img.shields.io/badge/license-MIT-green)
+!(https://img.shields.io/badge/license-MIT-green)
