@@ -260,7 +260,8 @@ or without tip text
 ## Shields Badges
 See more: [https://shields.io/](https://shields.io/)
 
-[![GitHub forks](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki)](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki)
-[![GitHub forks](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki)](https://github.com/fefong/markdown_readme/network)
+
+[![GitHub forks](https://img.shields.io/github/forks/fefong/markdown_readme)](https://github.com/fefong/markdown_readme/network)
 ![Markdown](https://img.shields.io/badge/markdown-project-red)
 
+![Markdown](https://img.shields.io/badge/license-MIT-green)
