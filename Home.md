@@ -265,7 +265,7 @@ to add tip text on mouse hover
 ## Shields Badges
 See more: [https://shields.io/](https://shields.io/) <br>
 [https://github.com/badges/shields](https://github.com/badges/shields)<br>
-![ddd](https://img.shields.io/badge/license-MIT-green)
+![ddd](https://img.shields.io/badge/license-MIT-green)<br>
 
 ![GitHub Repo forks](https://img.shields.io/github/forks/yasinnaal/Github-Markdown-Cheatsheet)<br>
 
