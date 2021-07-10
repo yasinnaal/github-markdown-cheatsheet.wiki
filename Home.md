@@ -235,16 +235,6 @@ Note: Colons : are used to align columns lef, right, center.
 
 ## UML diagrams
 
-```
-```mermaid
-graph LR
-A[Square Rect] -- Link text --> B((Circle))
-A --> C(Round Rect)
-B --> D{Rhombus}
-C --> D
-```
-```
-
 ```mermaid
 graph LR
 A[Square Rect] -- Link text --> B((Circle))
