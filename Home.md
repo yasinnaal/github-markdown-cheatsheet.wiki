@@ -277,4 +277,6 @@ You can search on [https://shields.io/](https://shields.io/) to see all github b
 
 You can show information about your repository like forks total...etc. 
 
+---
+
 References: [markdown cheatsheet online pdf](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
