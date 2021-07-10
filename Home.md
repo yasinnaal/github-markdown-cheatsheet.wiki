@@ -247,4 +247,11 @@ or without tip text
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
 
 ## Emoji
-
+Emoji;
+People - (😊 ; 😯 ; 💩);
+Nature - (☀️ ; ⛄ ; 🐶);
+Objects - (📁 ; 💻 ; 🔔);
+Places - (🌈 ; ⚠️ ; 🗽);
+Symbols - (♋ ; ❌ ; :shipit:);
+Kaomoji;
+Special-Symbols;
