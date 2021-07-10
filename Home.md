@@ -97,6 +97,9 @@ As Grace Hopper said:
 2. Item 2
 3. Item 3
 ```
+1. Item 1
+2. Item 2
+3. Item 3
 
 ## List CheckBox or Tasks Lists
 
@@ -105,10 +108,6 @@ As Grace Hopper said:
 - [x] Item B
 - [x] Item C
 ```
-1. Item 1
-2. Item 2
-3. Item 3
-
 - [ ] Item A
 - [x] Item B
 - [x] Item C
