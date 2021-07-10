@@ -86,8 +86,8 @@ As Grace Hopper said:
 ```
 * Item 1
 * Item 2
-  * Item 2a (add space manually)
-  * Item 2b (add space manually)
+  * Sub Item (add tow spaces manually)
+  * Sub Item (add tow spaces manually)
 * Item 3
 
 ## Ordered
@@ -95,10 +95,14 @@ As Grace Hopper said:
 ```
 1. Item 1
 2. Item 2
+  * Item 2a (add space manually)
+  * Item 2b (add space manually)
 3. Item 3
 ```
 1. Item 1
 2. Item 2
+  * Item 2a (add space manually)
+  * Item 2b (add space manually)
 3. Item 3
 
 ## List CheckBox or Tasks Lists
