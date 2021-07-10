@@ -269,7 +269,7 @@ See more: [https://shields.io/](https://shields.io/) <br>
 
 ![GitHub Repo forks](https://img.shields.io/github/forks/yasinnaal/Github-Markdown-Cheatsheet)<br>
 
-![GitHub Repo stars](https://img.shields.io/github/stars/yasinnaal/Github-Markdown-Cheatsheet)
+![GitHub Repo stars](https://img.shields.io/github/stars/yasinnaal/Github-Markdown-Cheatsheet) <br>
 
 You can search on [https://shields.io/](https://shields.io/) to see all github badges and create your own. <br>
 
