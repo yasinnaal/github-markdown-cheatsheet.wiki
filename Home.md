@@ -263,9 +263,8 @@ to add tip text on mouse hover
 [Special-Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#special-symbols)<br><br>
 
 ## Shields Badges
-See more:
-[https://shields.io/](https://shields.io/)
-
+See more:<br>
+[https://shields.io/](https://shields.io/)<br>
 [https://github.com/badges/shields](https://github.com/badges/shields)<br>
 
 ![ddd](https://img.shields.io/badge/license-MIT-green)<br>
