@@ -13,8 +13,8 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki
 [Links](#Links)<br>
 [Line Breaks](#Line-Breaks)<br>
 [Horizontal Line](#Horizontal-Line)<br>
-[Tables](#Tables)
-[Images](#Images)
+[Tables](#Tables)<br>
+[Images](#Images)<br>
 
 ## Headers
 
