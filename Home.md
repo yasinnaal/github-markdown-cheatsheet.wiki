@@ -16,6 +16,7 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki
 [Tables](#Tables)<br>
 [Images](#Images)<br>
 [Emoji](#Emoji)<br>
+[Shields Badges](#Shields-Badges)
 
 
 ## Headers
@@ -255,3 +256,6 @@ or without tip text
 [Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#symbols) - (:parking: , ❌ , :wheelchair:)<br><br>
 [Kaomoji](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#kaomoji)<br><br>
 [Special-Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#special-symbols)<br><br>
+
+## Shields Badges
+(https://github.com/yasinnaal/images/blob/main/badge-version.svg)
