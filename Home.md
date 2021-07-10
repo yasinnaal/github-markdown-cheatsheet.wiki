@@ -247,7 +247,7 @@ or without tip text
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
 
 ## Emoji
-## Emoji<br>
+[Emoji](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji)<br>
 ## People - (😊 , 😯 , ❤️)<br>
 ## Nature - (☀️ , ⛄ , 🐶)<br>
 ## Objects - (📁 , 💻 , 🔔)<br>
