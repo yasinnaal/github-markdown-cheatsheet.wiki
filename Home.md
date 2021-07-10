@@ -267,6 +267,6 @@ See more: [https://shields.io/](https://shields.io/)
 
 ![ddd](https://img.shields.io/badge/license-MIT-green)
 
-![ddd](/github/forks/:yasinnaal/:Github-Markdown-Cheatsheet?label=Fork)
+![ddd](https://github/forks/:yasinnaal/:Github-Markdown-Cheatsheet?label=Fork)
 
 
