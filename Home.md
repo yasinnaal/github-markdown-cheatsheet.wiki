@@ -234,6 +234,9 @@ Note: Colons : are used to align columns lef, right, center.
 |Row 2 Column 1| Row 2 Column 2| Row 2 Column 3|
 
 ## Images
+```
+![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
+```
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
 
 
