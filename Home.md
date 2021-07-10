@@ -248,10 +248,10 @@ or without tip text
 
 ## Emoji
 [Emoji](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji)<br>
-## People - (😊 , 😯 , ❤️)<br>
-## Nature - (☀️ , ⛄ , 🐶)<br>
-## Objects - (📁 , 💻 , 🔔)<br>
-## Places - (🌈 , ⚠️ , 🗽)<br>
-## Symbols - (♋ , ❌ , :shipit:)<br>
-## Kaomoji;<br>
-## Special-Symbols<br>
+[People](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#people) - (😊 , 😯 , ❤️)<br>
+[Nature](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#nature) - (☀️ , ⛄ , 🐶)<br>
+[Objects](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#objects) - (📁 , 💻 , 🔔)<br>
+[Places](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#places) - (🌈 , ⚠️ , 🗽)<br>
+[Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#symbols) - (♋ , ❌ , :shipit:)<br>
+[Kaomoji](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#kaomoji)<br>
+[Special-Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#special-symbols)<br>
