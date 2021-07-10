@@ -6,8 +6,8 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki
 [Emphasis (Style Text Bold, Italic, strikethrough)](#Emphasis)<br>
 [Blockquotes](#Blockquotes)<br>
 [Lists](#Lists)<br>
-[Ordered](#Ordered)<br>
-[List CheckBox](#List-CheckBox)<br>
+[Ordered List](#Ordered)<br>
+[List CheckBox - Task Lists](#List-CheckBox-or-Tasks-Lists)<br>
 [Email](#Email)<br>
 [Code - Programing languages](#Code)<br>
 [Links](#Links)<br>
@@ -98,13 +98,9 @@ As Grace Hopper said:
 3. Item 3
 ```
 
-## List-CheckBox
+## List CheckBox or Tasks Lists
 
 ```
-1. Item 1
-2. Item 2
-3. Item 3
-
 - [ ] Item A
 - [x] Item B
 - [x] Item C
