@@ -266,5 +266,5 @@ See more: [https://shields.io/](https://shields.io/)
 ![Markdown](https://img.shields.io/badge/markdown-project-red)
 
 ![ddd](https://img.shields.io/badge/license-MIT-green)
-![anytext](https://github.com/yasinnaal/images/blob/main/github_logo.png")
+![anytext](https://github.com/yasinnaal/images/blob/main/github_logo.png)
 
