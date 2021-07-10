@@ -252,6 +252,6 @@ or without tip text
 [Nature](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#nature) - (☀️ , ⛄ , 🐶)<br>
 [Objects](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#objects) - (📁 , 💻 , 🔔)<br>
 [Places](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#places) - (🌈 , ⚠️ , 🗽)<br>
-[Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#symbols) - (♋ , ❌ , :shipit:)<br>
+[Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#symbols) - (♋ , ❌ , :wheelchair:)<br>
 [Kaomoji](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#kaomoji)<br>
 [Special-Symbols](https://github.com/yasinnaal/Github-Markdown-Cheatsheet/wiki/Emoji#special-symbols)<br>
