@@ -269,5 +269,7 @@ See more: [https://shields.io/](https://shields.io/) <br>
 
 ![ddd](https://img.shields.io/github/forks/yasinnaal/Github-Markdown-Cheatsheet)<br>
 
-You can search [https://shields.io/](https://shields.io/) for github to see all related badges and create your own.
+You can search on [https://shields.io/](https://shields.io/) to see all github badges and create your own. <br>
+
+You can show information about your repository like forks total...etc.
 
