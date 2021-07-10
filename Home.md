@@ -80,8 +80,8 @@ As Grace Hopper said:
 ```
 * Item 1
 * Item 2
-  * Item 2a
-  * Item 2b
+  * Item 2a (add tow spaces manually)
+  * Item 2b (add tow spaces manually)
 * Item 3
 ```
 * Item 1
@@ -95,8 +95,8 @@ As Grace Hopper said:
 ```
 1. Item 1
 2. Item 2
-  * Item 2a (add space manually)
-  * Item 2b (add space manually)
+  * Item 2a (add tow spaces manually)
+  * Item 2b (add tow spaces manually)
 3. Item 3
 ```
 1. Item 1
