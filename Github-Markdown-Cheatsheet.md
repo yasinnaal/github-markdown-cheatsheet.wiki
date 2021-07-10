@@ -15,6 +15,8 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki
 [Horizontal Line](#Horizontal-Line)<br>
 [Tables](#Tables)<br>
 [Images](#Images)<br>
+[Emoji](#Emoji)<br>
+
 
 ## Headers
 
@@ -236,7 +238,13 @@ Note: Colons : are used to align columns lef, right, center.
 ## Images
 ```
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
+
+or without tip text
+
+!(https://github.com/yasinnaal/images/blob/main/github_logo.png")
+
 ```
 ![alt text](https://github.com/yasinnaal/images/blob/main/github_logo.png "Github Logo")
 
+##Emoji
 
