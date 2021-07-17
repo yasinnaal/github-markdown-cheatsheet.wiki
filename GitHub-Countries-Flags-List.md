@@ -46,7 +46,7 @@
 :cook_islands:|`:cook_islands:`|
 :chile:|`:chile:`|
 :cameroon:|`:cameroon:`|
-:china:|`:china:`|
+:chaina:|`:chaina:`|
 :colombia:|`:colombia:`|
 :costa_rica:|`:costa_rica:`|
 :cuba:|`:cuba:`|
