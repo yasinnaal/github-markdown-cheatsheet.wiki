@@ -182,7 +182,7 @@
 :saint pierre and miquelon:|`:saint pierre and miquelon:`|
 :pitcairn islands:|`:pitcairn islands:`|
 :puerto rico:|`:puerto rico:`|
-:palestine:|`:palestine:`|
+:palestinian_territories:|`:palestinian_territories:`|
 :portugal:|`:portugal:`|
 :palau:|`:palau:`|
 :paraguay:|`:paraguay:`|
