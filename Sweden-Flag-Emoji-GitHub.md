@@ -6,4 +6,3 @@ use the belllow markdown code:
 
 :sweden:
 
-:palestine:
