@@ -1,85 +1,84 @@
 |Flag|Code|
 |---|---|
-:andorra:|`:andorra:`|
-:united_arab_emirates:|`:united arab emirates:`|
+:united_arab_emirates:|`:united_arab_emirates:`|
 :afghanistan:|`:afghanistan:`|
-:antigua and barbuda:|`:antigua and barbuda:`|
+:antigua_and_barbuda:|`:antigua_and_barbuda:`|
 :anguilla:|`:anguilla:`|
 :albania:|`:albania:`|
 :armenia:|`:armenia:`|
 :angola:|`:angola:`|
 :antarctica:|`:antarctica:`|
 :argentina:|`:argentina:`|
-:american samoa:|`:american samoa:`|
+:american_samoa:|`:american_samoa:`|
 :austria:|`:austria:`|
 :australia:|`:australia:`|
 :aruba:|`:aruba:`|
 :åland:|`:åland:`|
 :azerbaijan:|`:azerbaijan:`|
-:bosnia and herzegovina:|`:bosnia and herzegovina:`|
+:bosnia_and_herzegovina:|`:bosnia_and_herzegovina:`|
 :barbados:|`:barbados:`|
 :bangladesh:|`:bangladesh:`|
 :belgium:|`:belgium:`|
-:burkina faso:|`:burkina faso:`|
+:burkina_faso:|`:burkina_faso:`|
 :bulgaria:|`:bulgaria:`|
 :bahrain:|`:bahrain:`|
 :burundi:|`:burundi:`|
 :benin:|`:benin:`|
-:saint barthélemy:|`:saint barthélemy:`|
+:saint_barthélemy:|`:saint_barthélemy:`|
 :bermuda:|`:bermuda:`|
 :brunei:|`:brunei:`|
 :bolivia:|`:bolivia:`|
-:bonaire, sint eustatius, and saba:|`:bonaire, sint eustatius, and saba:`|
+:bonaire,_sint_eustatius,_and_saba:|`:bonaire,_sint_eustatius,_and_saba:`|
 :brazil:|`:brazil:`|
 :bahamas:|`:bahamas:`|
 :bhutan:|`:bhutan:`|
-:bouvet island:|`:bouvet island:`|
+:bouvet_island:|`:bouvet_island:`|
 :botswana:|`:botswana:`|
 :belarus:|`:belarus:`|
 :belize:|`:belize:`|
 :canada:|`:canada:`|
-:cocos [keeling] islands:|`:cocos [keeling] islands:`|
-:dr congo:|`:dr congo:`|
-:central african republic:|`:central african republic:`|
-:congo republic:|`:congo republic:`|
+:cocos_[keeling]_islands:|`:cocos_[keeling]_islands:`|
+:dr_congo:|`:dr_congo:`|
+:central_african_republic:|`:central_african_republic:`|
+:congo_republic:|`:congo_republic:`|
 :switzerland:|`:switzerland:`|
-:ivory coast:|`:ivory coast:`|
-:cook islands:|`:cook islands:`|
+:ivory_coast:|`:ivory_coast:`|
+:cook_islands:|`:cook_islands:`|
 :chile:|`:chile:`|
 :cameroon:|`:cameroon:`|
 :china:|`:china:`|
 :colombia:|`:colombia:`|
-:costa rica:|`:costa rica:`|
+:costa_rica:|`:costa_rica:`|
 :cuba:|`:cuba:`|
-:cabo verde:|`:cabo verde:`|
+:cabo_verde:|`:cabo_verde:`|
 :curaçao:|`:curaçao:`|
-:christmas island:|`:christmas island:`|
+:christmas_island:|`:christmas_island:`|
 :cyprus:|`:cyprus:`|
 :czechia:|`:czechia:`|
 :germany:|`:germany:`|
 :djibouti:|`:djibouti:`|
 :denmark:|`:denmark:`|
 :dominica:|`:dominica:`|
-:dominican republic:|`:dominican republic:`|
+:dominican_republic:|`:dominican_republic:`|
 :algeria:|`:algeria:`|
 :ecuador:|`:ecuador:`|
 :estonia:|`:estonia:`|
 :egypt:|`:egypt:`|
-:western sahara:|`:western sahara:`|
+:western_sahara:|`:western_sahara:`|
 :eritrea:|`:eritrea:`|
 :spain:|`:spain:`|
 :ethiopia:|`:ethiopia:`|
 :finland:|`:finland:`|
 :fiji:|`:fiji:`|
-:falkland islands:|`:falkland islands:`|
+:falkland_islands:|`:falkland_islands:`|
 :micronesia:|`:micronesia:`|
-:faroe islands:|`:faroe islands:`|
+:faroe_islands:|`:faroe_islands:`|
 :france:|`:france:`|
 :gabon:|`:gabon:`|
-:united kingdom:|`:united kingdom:`|
+:united_kingdom:|`:united_kingdom:`|
 :grenada:|`:grenada:`|
 :georgia:|`:georgia:`|
-:french guiana:|`:french guiana:`|
+:french_guiana:|`:french_guiana:`|
 :guernsey:|`:guernsey:`|
 :ghana:|`:ghana:`|
 :gibraltar:|`:gibraltar:`|
@@ -87,15 +86,15 @@
 :gambia:|`:gambia:`|
 :guinea:|`:guinea:`|
 :guadeloupe:|`:guadeloupe:`|
-:equatorial guinea:|`:equatorial guinea:`|
+:equatorial_guinea:|`:equatorial_guinea:`|
 :greece:|`:greece:`|
-:south georgia and south sandwich islands:|`:south georgia and south sandwich islands:`|
+:south_georgia_and_south_sandwich_islands:|`:south_georgia_and_south_sandwich_islands:`|
 :guatemala:|`:guatemala:`|
 :guam:|`:guam:`|
 :guinea-bissau:|`:guinea-bissau:`|
 :guyana:|`:guyana:`|
-:hong kong:|`:hong kong:`|
-:heard island and mcdonald islands:|`:heard island and mcdonald islands:`|
+:hong_kong:|`:hong_kong:`|
+:heard_island_and_mcdonald_islands:|`:heard_island_and_mcdonald_islands:`|
 :honduras:|`:honduras:`|
 :croatia:|`:croatia:`|
 :haiti:|`:haiti:`|
@@ -103,9 +102,9 @@
 :indonesia:|`:indonesia:`|
 :ireland:|`:ireland:`|
 :israel:|`:israel:`|
-:isle of man:|`:isle of man:`|
+:isle_of_man:|`:isle_of_man:`|
 :india:|`:india:`|
-:british indian ocean territory:|`:british indian ocean territory:`|
+:british_indian_ocean_territory:|`:british_indian_ocean_territory:`|
 :iraq:|`:iraq:`|
 :iran:|`:iran:`|
 :iceland:|`:iceland:`|
@@ -119,17 +118,17 @@
 :cambodia:|`:cambodia:`|
 :kiribati:|`:kiribati:`|
 :comoros:|`:comoros:`|
-:st kitts and nevis:|`:st kitts and nevis:`|
-:north korea:|`:north korea:`|
-:south korea:|`:south korea:`|
+:st_kitts_and_nevis:|`:st_kitts_and_nevis:`|
+:north_korea:|`:north_korea:`|
+:south_korea:|`:south_korea:`|
 :kuwait:|`:kuwait:`|
-:cayman islands:|`:cayman islands:`|
+:cayman_islands:|`:cayman_islands:`|
 :kazakhstan:|`:kazakhstan:`|
 :laos:|`:laos:`|
 :lebanon:|`:lebanon:`|
-:saint lucia:|`:saint lucia:`|
+:saint_lucia:|`:saint_lucia:`|
 :liechtenstein:|`:liechtenstein:`|
-:sri lanka:|`:sri lanka:`|
+:sri_lanka:|`:sri_lanka:`|
 :liberia:|`:liberia:`|
 :lesotho:|`:lesotho:`|
 :lithuania:|`:lithuania:`|
@@ -140,15 +139,15 @@
 :monaco:|`:monaco:`|
 :moldova:|`:moldova:`|
 :montenegro:|`:montenegro:`|
-:saint martin:|`:saint martin:`|
+:saint_martin:|`:saint_martin:`|
 :madagascar:|`:madagascar:`|
-:marshall islands:|`:marshall islands:`|
-:north macedonia:|`:north macedonia:`|
+:marshall_islands:|`:marshall_islands:`|
+:north_macedonia:|`:north_macedonia:`|
 :mali:|`:mali:`|
 :myanmar:|`:myanmar:`|
 :mongolia:|`:mongolia:`|
 :macao:|`:macao:`|
-:northern mariana islands:|`:northern mariana islands:`|
+:northern_mariana_islands:|`:northern_mariana_islands:`|
 :martinique:|`:martinique:`|
 :mauritania:|`:mauritania:`|
 :montserrat:|`:montserrat:`|
@@ -160,9 +159,9 @@
 :malaysia:|`:malaysia:`|
 :mozambique:|`:mozambique:`|
 :namibia:|`:namibia:`|
-:new caledonia:|`:new caledonia:`|
+:new_caledonia:|`:new_caledonia:`|
 :niger:|`:niger:`|
-:norfolk island:|`:norfolk island:`|
+:norfolk_island:|`:norfolk_island:`|
 :nigeria:|`:nigeria:`|
 :nicaragua:|`:nicaragua:`|
 :netherlands:|`:netherlands:`|
@@ -170,18 +169,18 @@
 :nepal:|`:nepal:`|
 :nauru:|`:nauru:`|
 :niue:|`:niue:`|
-:new zealand:|`:new zealand:`|
+:new_zealand:|`:new_zealand:`|
 :oman:|`:oman:`|
 :panama:|`:panama:`|
 :peru:|`:peru:`|
-:french polynesia:|`:french polynesia:`|
-:papua new guinea:|`:papua new guinea:`|
+:french_polynesia:|`:french_polynesia:`|
+:papua_new_guinea:|`:papua_new_guinea:`|
 :philippines:|`:philippines:`|
 :pakistan:|`:pakistan:`|
 :poland:|`:poland:`|
-:saint pierre and miquelon:|`:saint pierre and miquelon:`|
-:pitcairn islands:|`:pitcairn islands:`|
-:puerto rico:|`:puerto rico:`|
+:saint_pierre_and_miquelon:|`:saint_pierre_and_miquelon:`|
+:pitcairn_islands:|`:pitcairn_islands:`|
+:puerto_rico:|`:puerto_rico:`|
 :palestinian_territories:|`:palestinian_territories:`|
 :portugal:|`:portugal:`|
 :palau:|`:palau:`|
@@ -192,30 +191,30 @@
 :serbia:|`:serbia:`|
 :russia:|`:russia:`|
 :rwanda:|`:rwanda:`|
-:saudi arabia:|`:saudi arabia:`|
-:solomon islands:|`:solomon islands:`|
+:saudi_arabia:|`:saudi_arabia:`|
+:solomon_islands:|`:solomon_islands:`|
 :seychelles:|`:seychelles:`|
 :sudan:|`:sudan:`|
 :sweden:|`:sweden:`|
 :singapore:|`:singapore:`|
-:saint helena:|`:saint helena:`|
+:saint_helena:|`:saint_helena:`|
 :slovenia:|`:slovenia:`|
-:svalbard and jan mayen:|`:svalbard and jan mayen:`|
+:svalbard_and_jan_mayen:|`:svalbard_and_jan_mayen:`|
 :slovakia:|`:slovakia:`|
-:sierra leone:|`:sierra leone:`|
-:san marino:|`:san marino:`|
+:sierra_leone:|`:sierra_leone:`|
+:san_marino:|`:san_marino:`|
 :senegal:|`:senegal:`|
 :somalia:|`:somalia:`|
 :suriname:|`:suriname:`|
-:south sudan:|`:south sudan:`|
-:são tomé and príncipe:|`:são tomé and príncipe:`|
-:el salvador:|`:el salvador:`|
-:sint maarten:|`:sint maarten:`|
+:south_sudan:|`:south_sudan:`|
+:são_tomé_and_príncipe:|`:são_tomé_and_príncipe:`|
+:el_salvador:|`:el_salvador:`|
+:sint_maarten:|`:sint_maarten:`|
 :syria:|`:syria:`|
 :eswatini:|`:eswatini:`|
-:turks and caicos islands:|`:turks and caicos islands:`|
+:turks_and_caicos_islands:|`:turks_and_caicos_islands:`|
 :chad:|`:chad:`|
-:french southern territories:|`:french southern territories:`|
+:french_southern_territories:|`:french_southern_territories:`|
 :togo:|`:togo:`|
 :thailand:|`:thailand:`|
 :tajikistan:|`:tajikistan:`|
@@ -225,28 +224,28 @@
 :tunisia:|`:tunisia:`|
 :tonga:|`:tonga:`|
 :turkey:|`:turkey:`|
-:trinidad and tobago:|`:trinidad and tobago:`|
+:trinidad_and_tobago:|`:trinidad_and_tobago:`|
 :tuvalu:|`:tuvalu:`|
 :taiwan:|`:taiwan:`|
 :tanzania:|`:tanzania:`|
 :ukraine:|`:ukraine:`|
 :uganda:|`:uganda:`|
-:u.s. minor outlying islands:|`:u.s. minor outlying islands:`|
-:united states:|`:united states:`|
+:u.s._minor_outlying_islands:|`:u.s._minor_outlying_islands:`|
+:united_states:|`:united_states:`|
 :uruguay:|`:uruguay:`|
 :uzbekistan:|`:uzbekistan:`|
-:vatican city:|`:vatican city:`|
-:st vincent and grenadines:|`:st vincent and grenadines:`|
+:vatican_city:|`:vatican_city:`|
+:st_vincent_and_grenadines:|`:st_vincent_and_grenadines:`|
 :venezuela:|`:venezuela:`|
-:british virgin islands:|`:british virgin islands:`|
-:u.s. virgin islands:|`:u.s. virgin islands:`|
+:british_virgin_islands:|`:british_virgin_islands:`|
+:u.s._virgin_islands:|`:u.s._virgin_islands:`|
 :vietnam:|`:vietnam:`|
 :vanuatu:|`:vanuatu:`|
-:wallis and futuna:|`:wallis and futuna:`|
+:wallis_and_futuna:|`:wallis_and_futuna:`|
 :samoa:|`:samoa:`|
 :kosovo:|`:kosovo:`|
 :yemen:|`:yemen:`|
 :mayotte:|`:mayotte:`|
-:south africa:|`:south africa:`|
+:south_africa:|`:south_africa:`|
 :zambia:|`:zambia:`|
 :zimbabwe:|`:zimbabwe:`|
