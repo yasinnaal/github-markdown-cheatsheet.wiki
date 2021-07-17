@@ -1,7 +1,7 @@
 |Flag|Code|
 |---|---|
 :andorra:|`:andorra:`|
-:united arab emirates:|`:united arab emirates:`|
+:united_arab_emirates:|`:united arab emirates:`|
 :afghanistan:|`:afghanistan:`|
 :antigua and barbuda:|`:antigua and barbuda:`|
 :anguilla:|`:anguilla:`|
