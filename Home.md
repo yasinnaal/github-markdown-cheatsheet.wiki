@@ -2,9 +2,9 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki
 
 #### Table of Contents
 
-###Common Options
+## Common Options
 
-* title_color - Card's title color (hex color). Default: 2f80ed.
+* ``` title_color ``` - Card's title color (hex color). Default: 2f80ed.
 * text_color - Body text color (hex color). Default: 434d58.
 * icon_color - Icons color if available (hex color). Default: 4c71f2.
 * border_color - Card's border color (hex color). Default: e4e2e2 (Does not apply when hide_border is enabled).
