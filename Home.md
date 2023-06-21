@@ -15,6 +15,9 @@ Welcome to the Github Markdown Cheatsheet (syntax) wiki
 * ``` locale ``` - set the language in the card (e.g. cn, de, es, etc.). Default: en.
 * ``` border_radius ``` - Corner rounding on the card. Default: 
 
+
+For any suggestions or feedback click [here](https://github.com/yasinnaal/yn-github-markdown-cheatsheet/issues)
+
 [Headers](#Headers)<br>
 [Emphasis (Style Text Bold, Italic, strikethrough)](#Emphasis)<br>
 [Blockquotes](#Blockquotes)<br>
