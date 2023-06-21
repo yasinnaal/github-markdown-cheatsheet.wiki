@@ -4,8 +4,6 @@ For any suggestions or feedback click [here](https://github.com/yasinnaal/yn-git
 
 #### Table of Contents
 
-## Common parameters can be used with URL 
-
 [Headers](#Headers)<br>
 [Emphasis (Style Text Bold, Italic, strikethrough)](#Emphasis)<br>
 [Blockquotes](#Blockquotes)<br>
